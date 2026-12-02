@@ -1,0 +1,16 @@
+# g m,d Kg/m^3,p_atm Pa,p_vapor Pa,lys m
+mode     = inlet# inlet,tank
+g        = 10
+d        = 1000
+p_atm    = 101325 # tank
+inlet_v  = 1.00
+inlet_p  = 200000
+p_vapor  = 2300
+lSys     = 15.00
+
+# Syntax {Pipe area(m^2), Height(m)(from water level),position between lSys(0.0 as start,lSys value as the end)}
+# inlet mode: height is measured from any reference level
+# tank mode: height is measured from the water surface
+{0.010, 0.0, 0.0}
+{1, -100.0, 7.5}
+{0.010, 0.0, 15.00}
