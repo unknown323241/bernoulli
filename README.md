@@ -1,6 +1,6 @@
 # Bernoulli pipe simulation
 
-A small C++ program that shows Bernoulli's principle in a pipe. Water flows through a pipe that changes width and height. The program draws the pipe, colours it by pressure, and moves particles along it at the real speed of the water.And This is my School project.
+A small C++ program that shows Bernoulli's principle in a pipe. Water flows through a pipe that changes width and height. The program draws the pipe, colours it by pressure, and moves particles along it at the real speed of the water.This is my School project,I  also use claude to help me in rendering and file reading.
 
 ![screenshot](screenshot000.png)
 
